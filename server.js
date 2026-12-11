@@ -11,9 +11,9 @@ const recentLogs = [];
 // ============================================================
 // Vision+ Token & Stream URL Cache
 // ============================================================
-const VISION_TOKEN = 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjQ5NzE4NTQ2LCJ0eSI6IlVTRVIiLCJwY2kiOiIxMTM2NjgxNTUiLCJod0lkIjoiMjBmYjUzMmMtODFmZi00OGQ0LWI1NmUtNTRlYWNhMDEwZWEyIiwiZXhwIjoxNzk1NzA1NTczLCJwbiI6Ik1OQyIsImNpZCI6MjE3Njc1NDg0fQ.9iVcxLA-RZrwvb2I9c3zFXN0rLdXfR_XFkGtHpuJPqk';
-const VISION_HW_ID = '20fb532c-81ff-48d4-b56e-54eaca010ea2';
-const VISION_PROV_DATA = 'eyJwcm92aXNpb25pbmciOlt7InN5c3RlbSI6InZlcmltYXRyaXgiLCJkYXRhIjpbeyJuYW1lIjoidnVpZCIsInZhbHVlIjoiMjBmYjUzMmMtODFmZi00OGQ0LWI1NmUtNTRlYWNhMDEwZWEyIn1dfV19';
+const VISION_TOKEN = 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjQ5NzE4NTQ2LCJ0eSI6IlVTRVIiLCJwY2kiOiIxMTM2NjgxNTUiLCJod0lkIjoiNGY5OGM5ODUtMDZjNC00YTU5LTllMzYtOWMzMWM3OTI4OTcyIiwiZXhwIjoxNzk2OTg4Mzg2LCJwbiI6Ik1OQyIsImNpZCI6MjE3Njc1NDg0fQ.IsfEDf-ZHVK3qV5gO_PyKICWUE9gXq5maomuxZBCXWo';
+const VISION_HW_ID = '4f98c985-06c4-4a59-9e36-9c31c7928972';
+const VISION_PROV_DATA = 'eyJwcm92aXNpb25pbmciOlt7InN5c3RlbSI6InZlcmltYXRyaXgiLCJkYXRhIjpbeyJuYW1lIjoidnVpZCIsInZhbHVlIjoiNGY5OGM5ODUtMDZjNC00YTU5LTllMzYtOWMzMWM3OTI4OTcyIn1dfV19';
 const VISION_PROFILE_ID = '30098954';
 
 // mediapackage "url" param per channel untuk getPlayableUrlAndLicense
